@@ -23,4 +23,4 @@ google-cloud-aiplatform==1.159.0
 google-cloud-documentai==3.17.0
 google-cloud-firestore==2.34.1
 google-cloud-storage==2.19.0
-google-genai==2.33.0
+google-genai==3.6.1
